@@ -56,7 +56,7 @@ Extra stuff Eric would like to see:
 - Paste information somewhere else
 
 
-## Conclusions
+## 📝 Conclusions
 I learned a lot about Eric during the first test session. He prefers to use voice commands in Dutch rather than English. He uses his mouse comfortably so clicking on a screen to use his microphone on his laptop should be doable for Eric.  
 
 Things I would like to focus on:
