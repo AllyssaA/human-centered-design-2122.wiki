@@ -5,11 +5,14 @@ Last week I was able to test out my prototype with Eric. This week I'll be conti
 ## Improving prototype
 This week I want to improve the prototype I already have. I want to take the feedback Eric has given me and bring that back into the prototype.
 
-I started by changing the articles from random picked out articles from NOS news website to something that would interest Eric. He said he liked the game Dungeon and Dragons so I translated a section of the DnD website and replaced the articles with DnD text. 
+I started by changing the articles from random picked out articles from NOS news website to something that would interest Eric. He said he liked the game Dungeon and Dragons so I translated a section of the DnD website and replaced the articles with DnD text. I also changed the X image to turn off the microphone to a GIF of a DnD dice.
+
+<img src="https://c.tenor.com/2wQ0Lj2L4dsAAAAd/d20-dnd.gif" width="100">
+
 
 Next up was trying to fix the bug where the articles would disappear once Eric used the select command. This took me hours and lack of sleep to fix. Turns out somewhere in my code I used curly brackets `{}` instead of parentheses `()`. Once that was fixed I added a transcript so that Eric will be able to see what the microphone is picking up when he's speaking. 
 
-After I got the transcript working I worked on adding feedback once you successfully selected text. I kept the basic yellow highlight and made the selected text bold and added a larger font size to the selected text. 
+After I got the transcript working I worked on adding feedback once you successfully selected text. I kept the basic yellow highlight and made the selected text bold and added a larger font size to the selected text.  
 
 The week before Eric tried to use the copy command to also select so he would says `copy this text` so his expectation was that if he would say that, that the text he would say would be copied onto the clipboard. I tried coding this and adding this copy command but I couldn't get it working in time before testing my prototype for the last time with Eric.
 
