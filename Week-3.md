@@ -48,6 +48,11 @@ Things Eric would like to see:
 ## 🔏 Conclusion
 This was the last week of the assignment. What bothered me was that the microphone wouldn't pick up Eric's voice right away. Which I find weird because last time I let Eric test my prototype, the microphone picked up his voice perfectly. This could be because this time around we tested in an environment with some background noise where multiple people were speaking to each other and the previous testing moment we were testing in a closed room where everyone waas quiet when a student was testing their prototype with Eric. 
 
+## Recommendations 
+This is a list I would like to work on if I were to continue to work on this prototype.
+- Select multiple parts of text
+- Add more nonsense
+- Styling
 
 
 
