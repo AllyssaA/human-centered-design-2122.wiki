@@ -39,6 +39,8 @@ It took Eric a couple of tries for the microphone to pick up what he was saying.
 
 Eric liked the highlighted text, changing font size of selected text and the bold that's applied. He liked the way it stood out especially if you have large amount of text.   
 
+<img src="https://github.com/AllyssaA/human-centered-design-2122/blob/main/src/assets/latest_prototype.png" alt="Latest prototype that was tested by Eric" style="height: 100px; width:100px;"/>
+
 Things Eric would like to see:
 - Select multiple section of text so have first selection, second selection, copy first and second selection and paste whole selection
 - Option to make microphone draggable
