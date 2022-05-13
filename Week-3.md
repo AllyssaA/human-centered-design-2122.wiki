@@ -51,8 +51,10 @@ This was the last week of the assignment. What bothered me was that the micropho
 ## Recommendations 
 This is a list I would like to work on if I were to continue to work on this prototype.
 - Select multiple parts of text
-- Add more nonsense
 - Styling, I kept it really basic
+- Option to make microphone draggable
+
+Personally I also would've liked to add more nonsense. Maybe add a command that rolls a dnd dice on screen.
 
 
 
