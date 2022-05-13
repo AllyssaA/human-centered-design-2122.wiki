@@ -1,6 +1,6 @@
 ## 👋 Introduction
 
-Eric is a designer. He often organises design evenings where he tries to bring disabled people together with designers and creators. Eric has worked with students in the makers lab. Eric always wanted to play guitar but because of his disabilities he wasn't able to, until a team of students created a prototype device which he was able to play guitar with.
+Eric is a designer and he often organises design evenings where he tries to bring disabled people together with designers and creators. Eric has worked with students in the makers lab. Eric always wanted to play guitar but because of his disabilities he wasn't able to, until a team of students created a prototype device which he was able to play guitar with.
 
 ### Assumptions
 Before meeting Eric I had only learned about him from the introduction lecture and what was written on GitHub about him. I had heard he had certain motor impairment and that he is using a wheelchair to get himself around. So I had a couple of assumptions about Eric before meeting him, with these assumptions I would be able to ask him questions and get to know him better.
